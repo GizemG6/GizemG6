@@ -1,53 +1,77 @@
-<h1 align="center">Hi, I'm Gizem 👋</h1>
+<div align="center">
 
-<p align="center">
-Backend-focused Software Engineer — .NET · Go · Rust · Docker
+# Gizem Güneş
+
+**Software Engineer · Backend & AI**
+
+I design and build backend systems that are reliable, maintainable and built to scale,<br>
+and I bring AI into real products in ways that are useful, not just impressive.
+
+<br>
+
+<a href="https://linkedin.com/in/gizm01"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://medium.com/@0.gizemgunes"><img src="https://img.shields.io/badge/Medium-111111?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+<a href="mailto:0.gizemgunes@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+
+</div>
+
+<br>
+
+### About
+
+I'm a backend-focused engineer working mainly with **.NET** and **Go**. Most of my work lives
+where architecture matters: service boundaries, data flow, APIs that other teams rely on, and
+systems that need to stay understandable as they grow.
+
+Lately a growing part of my time goes into **AI engineering**: building LLM-powered
+applications, AI-assisted developer tools and automation, and figuring out how to make them
+dependable enough for production.
+
+<br>
+
+### What I focus on
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Backend & Architecture**
+- Clean / Onion Architecture, CQRS, DDD principles
+- Microservices, API gateways, service communication
+- REST API design, authentication & authorization
+- Performance, observability and maintainability
+
+</td>
+<td width="50%" valign="top">
+
+**AI Engineering**
+- LLM-powered applications and assistants
+- AI-assisted developer tools and workflows
+- Integrating AI into existing backend systems
+- Prompting, evaluation and reliability in production
+
+</td>
+</tr>
+</table>
+
+<br>
+
+### Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,go,rust,python,ts,angular&theme=dark" alt="Languages and frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,git,github,postman&theme=dark" alt="Data and tooling">
 </p>
 
-<p align="center">
-I build backend systems and APIs with clean architecture: Onion Architecture, CQRS, microservices, and containerized setups.
-Lately I've been building AI-powered tools as well.
-</p>
+<br>
 
-<p align="center">
-  <a href="https://linkedin.com/in/gizm01"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://medium.com/@0.gizemgunes"><img src="https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white" alt="Medium"></a>
-  <a href="mailto:0.gizemgunes@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+### How I work
 
----
+> Simple over clever. Clear boundaries over tight coupling.<br>
+> Software is read far more often than it's written, so I optimize for the next person who opens the code.
 
-## 🛠️ Tech Stack
+<br>
 
-**Languages:** C# · Go · Rust · TypeScript · JavaScript · Python
-**Backend:** ASP.NET Core · Entity Framework Core · MediatR / CQRS · SignalR · JWT Auth · Gorilla Mux
-**Data:** PostgreSQL · MongoDB · SQL Server
-**DevOps:** Docker · Docker Compose · Swagger / OpenAPI · Postman
-**Frontend:** Angular
-**Architecture:** Onion Architecture · Microservices · API Gateway · SOLID
-
----
-
-## ⭐ Featured Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**BiTaksi TaxiHub**](https://github.com/GizemG6/bitaksi-taxihub) | Microservices taxi management system with an API Gateway, Driver Service, auth flow, rate limiting and Swagger docs | Go · Docker · MongoDB |
-| [**E-Commerce System with Go**](https://github.com/GizemG6/ecommerce-system-with-go) | REST API with user auth, product CRUD and a shopping cart with checkout | Go · PostgreSQL · Docker |
-| [**Expense Tracking System**](https://github.com/GizemG6/ExpenseTrackingSystem) | Expense management for field employees with Admin/Employee roles and approval flow | ASP.NET Core · Onion Architecture · JWT |
-| [**CarBook**](https://github.com/GizemG6/CarBook) | Car rental platform with real-time notifications | .NET 8 · CQRS · MediatR · SignalR |
-| [**RewardSystem**](https://github.com/GizemG6/RewardSystem) | Reward system built during a Rust bootcamp | Rust |
-| [**Invoice Management System**](https://github.com/GizemG6/InvoiceManagementSystem) | Invoice management web app | ASP.NET Core |
-
----
-
-## 🌱 Currently
-
-- Building AI-powered developer and productivity tools
-- Going deeper into system design and cloud infrastructure
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GizemG6&layout=compact&hide_border=true" alt="Top languages">
-</p>
+<div align="center">
+<sub>Open to conversations about backend architecture, AI products and engineering roles.</sub>
+</div>
