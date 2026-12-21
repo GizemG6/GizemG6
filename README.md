@@ -127,7 +127,7 @@ stake tokens and earn rewards on stake.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=GizemG6&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5FD8EC&icon_color=B46CFF&ring_color=5FD8EC&rank_icon=github" alt="GitHub stats" height="170"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GizemG6&hide=html,css,scss&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5FD8EC&langs_count=8" alt="Top languages" height="170">
+<img src="https://github-readme-stats.vercel.app/api?username=GizemG6&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5FD8EC&icon_color=B46CFF&ring_color=5FD8EC&rank_icon=github" alt="GitHub stats" height="170"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GizemG6&hide=html,css,scss&layout=compact&hide_progress=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5FD8EC&langs_count=8" alt="Top languages" height="170">
 
 <img src="https://streak-stats.demolab.com?user=GizemG6&theme=tokyonight&hide_border=true&background=0D1117&ring=5FD8EC&fire=B46CFF&currStreakLabel=5FD8EC" alt="GitHub streak" width="70%">
 
