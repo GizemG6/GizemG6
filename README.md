@@ -29,8 +29,7 @@ dependable enough for production. On the side, I build on-chain apps with **Rust
 
 - 🔭 Currently building **[Circlepot](https://github.com/GizemG6/circlepot)**: rotating savings circles on Stellar (Soroban)
 - 🌱 Going deeper into LLM evaluation and reliability in production
-- ✍️ Writing about what I learn on [Medium](https://medium.com/@0.gizemgunes)
-- 💬 Ask me about backend architecture, microservices, Go, .NET or Soroban
+- 💬 Ask me about backend architecture, microservices, Go, .NET or Rust
 
 <br>
 
